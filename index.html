@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>The Louvre Detective</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --main-bg: #0d0d0d;
+      --accent: #c19a6b;
+      --text-light: #f4f4f4;
+      --card-bg: #1f1f1f;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Roboto', sans-serif;
+      background-color: var(--main-bg);
+      color: var(--text-light);
+    }
+
+    header {
+      text-align: center;
+      padding: 40px 20px;
+      background: linear-gradient(to right, #1f1f1f, #2c2c2c);
+    }
+
+    header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 3em;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+
+    nav button {
+      background-color: var(--accent);
+      color: #000;
+      border: none;
+      padding: 10px 20px;
+      margin: 10px;
+      font-weight: bold;
+      cursor: pointer;
+      border-radius: 5px;
+      transition: background 0.3s ease;
+    }
+
+    nav button:hover {
+      background-color: #e0b07d;
+    }
+
+    section {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .roadmap {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .phase {
+      background-color: var(--card-bg);
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px #000;
+      transition: transform 0.3s ease;
+    }
+
+    .phase:hover {
+      transform: translateY(-5px);
+    }
+
+    img {
+      width: 100%;
+      border-radius: 10px;
+      margin-top: 20px;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    .lang-en,
+    .lang-fr {
+      display: none;
+    }
+  </style>
+  <script>
+    function switchLang(lang) {
+      document.querySelectorAll('.lang-en, .lang-fr').forEach(el => el.style.display = 'none');
+      document.querySelectorAll('.lang-' + lang).forEach(el => el.style.display = 'block');
+    }
+    window.onload = () => switchLang('en');
+  </script>
+</head>
+
+<body>
+  <header>
+    <h1>The Louvre Detective 🕵️‍♂️</h1>
+    <p>The most mysterious memecoin in the crypto museum</p>
+    <nav>
+      <button onclick="switchLang('en')">English</button>
+      <button onclick="switchLang('fr')">Français</button>
+    </nav>
+  </header>
+
+  <section class="lang-en">
+    <h2>Roadmap</h2>
+    <div class="roadmap">
+      <div class="phase">Phase 1: Launch of $DET token and website</div>
+      <div class="phase">Phase 2: Expansion of the cult</div>
+      <div class="phase">Phase 3: Community puzzle: solve the Louvre heist clues</div>
+      <div class="phase">Phase 4: Partnership with art and meme communities and Sherlock Holmes</div>
+      <div class="phase">
+        <strong>Phase 5: Token burn</strong><br>
+        Starting at 100k MC, the 5% token burn begins:<br><br>
+        <ul>
+          <li>100k: 5% of the supply</li>
+          <li>200k: 5% of the supply</li>
+          <li>300k: 5% of the supply</li>
+          <li>400k: 5% of the supply</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="lang-fr">
+    <h2>Feuille de route</h2>
+    <div class="roadmap">
+      <div class="phase">Phase 1 : Lancement du jeton $DET et du site web</div>
+      <div class="phase">Phase 2 : L'expansion du culte</div>
+      <div class="phase">Phase 3 : Énigme communautaire : résolvez les indices du vol du Louvre</div>
+      <div class="phase">Phase 4 : Partenariat avec les communautés d'art, de mèmes et Sherlock Holmes</div>
+      <div class="phase">
+        <strong>Phase 5 : Brûlage de jetons</strong><br>
+        À partir de 100k MC, une brûlure de 5 % commence :<br><br>
+        <ul>
+          <li>100k : 5 % de l’offre</li>
+          <li>200k : 5 % de l’offre</li>
+          <li>300k : 5 % de l’offre</li>
+          <li>400k : 5 % de l’offre</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>🖼️ The Heist / Le Casse</h2>
+    <p class="lang-en">Explore the mystery behind the Louvre robbery. Here are some references:</p>
+    <p class="lang-fr">Explorez le mystère du vol au Louvre. Voici quelques références :</p>
+    <ul>
+      <li><a href="https://abcnews.go.com/International/thieves-robbed-louvre-minutes-minute-minute-breakdown-daring/story?id=126719610" target="_blank">ABC News: Minute-by-minute breakdown</a></li>
+      <li><a href="https://time.com/7326868/louvre-robbery-museum-crown-jewels/" target="_blank">Time: Escape and investigation</a></li>
+      <li><a href="https://www.dailymail.co.uk/news/article-15223053/Louvre-heist-sends-internet-conspiracy-theorists-overdrive-sleuths-insist-museum-burglary-FAKED.html" target="_blank">Daily Mail: Viral theories</a></li>
+    </ul>
+    <img src="https://example.com/louvre-heist.jpg" alt="Louvre Heist">
+    <img src="https://example.com/detective-character.jpg" alt="Detective Character">
+  </section>
+</body>
+
+</html>
